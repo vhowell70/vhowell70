@@ -1,14 +1,14 @@
 ## Hi there I am Victoria Howell 👋
 
 ### About Me
-I am a molecular laboratory technologist/supervisor with a Master of Science in Bioinformatics and five years of experience in molecular diagnostics, next-generation sequencing (NGS), and genetic testing.
+I am a molecular laboratory technologist and supervisor with a Master of Science in Bioinformatics and five years of experience in molecular diagnostics, next-generation sequencing (NGS), and genetic testing.
 
-My professional background includes hereditary genetic, infectious disease, and PGx testing. Also DNA extraction, library preparation, sequencing quality control, and laboratory workflow management. I am interested in bridging the gap between molecular laboratory workflows and computational genomic analysis.
+My professional background includes hereditary genetic, infectious disease, pharmacogenomics (PGx) testing, DNA extraction, library preparation, sequencing quality control, and laboratory workflow management. I am interested in bridging the gap between molecular laboratory workflows and computational genomic analysis.
 
 I am currently expanding my computational portfolio through independent bioinformatics projects focused on clinical genomics, genetic variant analysis, and reproducible sequencing pipelines.
 
 ### Technical Skills
-#### Programing Languages
+#### Programming Languages
 - Python
 - R
 - Bash
@@ -35,6 +35,7 @@ I am currently expanding my computational portfolio through independent bioinfor
 - RNA Extraction
 - PCR and qPCR
 - Sequencing quality control
+- Library Preparation
 - Data Review
 - Validation/Verification
 - Calibration
@@ -50,9 +51,9 @@ I am currently expanding my computational portfolio through independent bioinfor
 - Reproducible bioinformatics workflows
 
 #### Bioinformatics Portfolio
-#### Project     |       Focus    
-_______________
-Alzheimer's Disease Genetic Variant Analysis | Genomics, variant annotation, R
+#### Project | Focus | Status
+_____
+Alzheimer's Disease Genetic Variant Analysis | Genomics, variant annotation, R | Repository in preparation
 
 #### Education
 Master of Science in Bioinformatics
@@ -65,7 +66,7 @@ East Stroudsburg University, August 2021
 My goal is to transition into clinical bioinformatics and computational genomics, applying my molecular laboratory experience and computational training to support genetic research, disease characterization, and precision medicine.
 
 #### Connect With Me
-- Linkedin: [www.linkedin.com/in/victorialhowell]
+- LinkedIn: [www.linkedin.com/in/victorialhowell]
 
 
 
