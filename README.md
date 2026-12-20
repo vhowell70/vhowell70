@@ -51,9 +51,9 @@ I am currently expanding my computational portfolio through independent bioinfor
 - Reproducible bioinformatics workflows
 
 #### Bioinformatics Portfolio
-#### Project | Focus | Status
-_____
-Alzheimer's Disease Genetic Variant Analysis | Genomics, variant annotation, R | Repository in preparation
+|Project | Focus | Status |
+|--- | --- | --- |
+| Alzheimer's Disease Genetic Variant Analysis | Genomics, variant annotation, R | Repository in preparation |
 
 #### Education
 Master of Science in Bioinformatics
